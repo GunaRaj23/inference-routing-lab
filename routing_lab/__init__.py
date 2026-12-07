@@ -1,0 +1,1 @@
+"""Offline inference routing benchmark."""
